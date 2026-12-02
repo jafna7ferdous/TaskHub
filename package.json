@@ -1,0 +1,15 @@
+{
+  "name": "taskhub",
+  "version": "1.0.0",
+  "description": "TaskHub - task manager for CSE 3200 final project",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "express": "^4.18.2",
+    "express-session": "^1.17.3",
+    "mysql2": "^3.6.0"
+  }
+}

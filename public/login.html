@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login | TaskHub</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">TaskHub</div>
+    <nav><a href="register.html">Register</a></nav>
+  </header>
+
+  <main>
+    <section class="card">
+      <h1>Welcome back</h1>
+      <p class="subtitle">Log in to open your dashboard.</p>
+
+      <div id="formAlert" class="alert"></div>
+
+      <form id="loginForm" novalidate>
+        <div class="field">
+          <label for="email">Email</label>
+          <input type="email" id="email" placeholder="you@example.com" autocomplete="email">
+          <div class="field-error" id="emailError"></div>
+        </div>
+
+        <div class="field">
+          <label for="password">Password</label>
+          <div class="input-wrap">
+            <input type="password" id="password" placeholder="Your password" autocomplete="current-password">
+            <button type="button" class="toggle-password" data-target="password">Show</button>
+          </div>
+          <div class="field-error" id="passwordError"></div>
+        </div>
+
+        <label class="remember"><input type="checkbox" id="remember"> Remember me</label>
+
+        <button type="submit" class="btn full">Login</button>
+      </form>
+
+      <p class="switch-link">New here? <a href="register.html">Create an account</a></p>
+    </section>
+  </main>
+
+  <footer>CSE 3200 Final Project</footer>
+
+  <script src="js/utils.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/tasks.js"></script>
+  <script src="js/login.js"></script>
+</body>
+</html>

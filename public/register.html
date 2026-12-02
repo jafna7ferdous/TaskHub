@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Register | TaskHub</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">TaskHub</div>
+    <nav><a href="login.html">Login</a></nav>
+  </header>
+
+  <main>
+    <section class="card">
+      <h1>Create account</h1>
+      <p class="subtitle">Sign up to start managing your tasks.</p>
+
+      <div id="formAlert" class="alert"></div>
+
+      <form id="registerForm" novalidate>
+        <div class="field">
+          <label for="name">Full name</label>
+          <input type="text" id="name" placeholder="John Doe" autocomplete="name">
+          <div class="field-error" id="nameError"></div>
+        </div>
+
+        <div class="field">
+          <label for="email">Email</label>
+          <input type="email" id="email" placeholder="you@example.com" autocomplete="email">
+          <div class="field-error" id="emailError"></div>
+        </div>
+
+        <div class="field">
+          <label for="password">Password</label>
+          <div class="input-wrap">
+            <input type="password" id="password" placeholder="At least 6 characters" autocomplete="new-password">
+            <button type="button" class="toggle-password" data-target="password">Show</button>
+          </div>
+          <div class="strength"><div id="strengthBar"></div></div>
+          <div class="strength-text" id="strengthText"></div>
+          <div class="field-error" id="passwordError"></div>
+        </div>
+
+        <div class="field">
+          <label for="confirmPassword">Confirm password</label>
+          <div class="input-wrap">
+            <input type="password" id="confirmPassword" placeholder="Repeat password" autocomplete="new-password">
+            <button type="button" class="toggle-password" data-target="confirmPassword">Show</button>
+          </div>
+          <div class="field-error" id="confirmPasswordError"></div>
+        </div>
+
+        <button type="submit" class="btn full">Register</button>
+      </form>
+
+      <p class="switch-link">Already have an account? <a href="login.html">Log in</a></p>
+    </section>
+  </main>
+
+  <footer>CSE 3200 Final Project</footer>
+
+  <script src="js/utils.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/tasks.js"></script>
+  <script src="js/register.js"></script>
+</body>
+</html>

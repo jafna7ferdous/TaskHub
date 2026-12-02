@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard | TaskHub</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">TaskHub</div>
+    <nav><a href="#" id="logoutLink" onclick="Auth.logout(); return false;">Logout</a></nav>
+  </header>
+
+  <main>
+    <div class="dashboard">
+      <!-- Profile panel -->
+      <aside class="panel profile">
+        <div class="avatar" id="avatar">U</div>
+        <h2 id="welcomeName">User</h2>
+        <p class="subtitle">You are logged in.</p>
+        <div class="profile-info">
+          <p><span>Email</span><span id="profileEmail"></span></p>
+          <p><span>Joined</span><span id="profileDate"></span></p>
+        </div>
+        <button class="btn secondary" id="logoutBtn">Logout</button>
+        <button class="btn danger" id="deleteAccountBtn">Delete account</button>
+      </aside>
+
+      <!-- Task manager (CRUD) -->
+      <section class="panel">
+        <h2>My Tasks</h2>
+        <p class="subtitle">Create, read, update and delete your tasks.</p>
+
+        <div class="stats">
+          <div class="stat"><strong id="statTotal">0</strong><span>Total</span></div>
+          <div class="stat"><strong id="statActive">0</strong><span>Active</span></div>
+          <div class="stat"><strong id="statDone">0</strong><span>Done</span></div>
+        </div>
+
+        <form id="taskForm" class="task-form" novalidate>
+          <div class="field">
+            <input type="text" id="taskTitle" placeholder="What do you need to do?">
+            <div class="field-error" id="taskTitleError"></div>
+          </div>
+          <select id="taskPriority">
+            <option value="low">Low</option>
+            <option value="medium" selected>Medium</option>
+            <option value="high">High</option>
+          </select>
+          <div class="form-buttons">
+            <button type="submit" class="btn" id="saveTaskBtn">Add Task</button>
+            <button type="button" class="btn secondary hidden" id="cancelEditBtn">Cancel</button>
+          </div>
+        </form>
+
+        <div class="toolbar">
+          <input type="text" id="searchInput" placeholder="Search tasks...">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="active">Active</button>
+          <button class="filter-btn" data-filter="done">Done</button>
+        </div>
+
+        <ul class="task-list" id="taskList"></ul>
+      </section>
+    </div>
+  </main>
+
+  <footer>CSE 3200 Final Project</footer>
+
+  <script src="js/utils.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/tasks.js"></script>
+  <script src="js/dashboard.js"></script>
+</body>
+</html>
